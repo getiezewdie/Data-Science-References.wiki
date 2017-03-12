@@ -1,4 +1,4 @@
-Notes for the Data Science
+Notes for the Data Science Course: 
 packages used:
 * dplyr- the data used for this example was midwest
 * ggplot2-ggsave- the data used for this example was diamonds
